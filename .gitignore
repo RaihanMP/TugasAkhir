@@ -1,0 +1,23 @@
+# Local database connection settings
+/config/database.php
+/config/database.local.php
+
+# PHP session data and generated image previews
+/storage/sessions/*
+!/storage/sessions/.gitignore
+!/storage/sessions/.htaccess
+/storage/*-preview.*
+
+# Runtime uploads (product assets already tracked under assets/images/products)
+/upload/products/*
+!/upload/products/.htaccess
+!/upload/products/index.html
+
+# Local environment/editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+/.idea/
+/.vscode/
